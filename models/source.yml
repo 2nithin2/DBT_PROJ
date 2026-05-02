@@ -1,0 +1,15 @@
+
+version: 2
+
+sources:
+  - name: sqlprac
+    database: SQLPRAC
+    schema: PUBLIC
+    tables:
+      - name: emp
+        description: Employee table with salary and department info
+        columns:
+          - name: EMPNO
+            tests:
+              - unique
+              - not_null
